@@ -1,0 +1,44 @@
+/* 
+Author: Meghan Migliore
+Date: November 29, 2026
+File Name: Styles.css
+*/
+
+body, header, nav, footer {
+  margin: 0%;
+  padding: 0%;
+  border: 0;
+}
+footer {
+  text-align: center;
+}
+/*style rules for mobile viewports*/
+@media screen and (min-width: 320px), print{
+.mobile {
+  header {
+    position: -webkit-sticky;
+    position: sticky;
+    top: 0%;
+  }
+  nav {
+    padding: 1%;
+    margin-bottom: 1%;
+  }
+}
+}
+/*style rules for desktop viewports*/
+@media screen and (min-width: 769px), print {
+.desktop-tablet {
+  header {
+    position: static;
+    float: left;
+    width: 25%;
+}
+  nav {
+    float: right;
+    margin: 5em 3em 0 0;
+    width: 70%;
+}
+}
+}
+/*style rules for the tablet viewport on the hobby page*/
