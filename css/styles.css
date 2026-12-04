@@ -4,7 +4,7 @@ Date: November 29, 2026
 File Name: Styles.css
 */
 
-body, header, nav, footer {
+body, header, nav, footer, ul, article, aside, figure, figcaption {
   margin: 0%;
   padding: 0%;
   border: 0;
@@ -68,6 +68,9 @@ nav li:first-child {
 }
 
 /* default style rules for the main area */
+.hero {
+  display: block;
+}
 main h1 {
   font-weight: bold;
   font-family:Georgia, 'Times New Roman', Times, serif;
@@ -119,6 +122,9 @@ footer a {
   main h1 {
     text-align: center;
   }
+  .hero {
+    display: none;
+  }
 }
 /*style rules for the tablet viewport go here*/
 @media screen and (min-width: 481px), print {
@@ -137,6 +143,9 @@ footer a {
   .tab-desk {
     display: block;
   }
+  * {
+  box-sizing: border-box;
+  }
   /* desktop rules for the header */
   header {
     float: left;
@@ -148,9 +157,11 @@ footer a {
     float: right;
     width: 70%;
     margin: 4em 1em 0 0;
+    padding-left: 0%;
   }
   nav ul {
     text-align: right;
+    display: inline;
   }
   nav li {
     border: none;
@@ -166,6 +177,9 @@ footer a {
   main {
     clear:both;
   }
+  .hero {
+    display: block;
+  }
   .grid {
     display: grid;
     grid-template-columns: auto auto auto;
@@ -178,7 +192,7 @@ footer a {
     padding-left: 10px;
   }
   .grid p {
-    text-align: left;
+    text-align: justify;
     font-size: 1.5em;
     font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   }
