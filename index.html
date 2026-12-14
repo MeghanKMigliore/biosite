@@ -2,7 +2,7 @@
 <!--
   Student Name: Meghan Migliore
   File Name: index.html
-  Date: November 29 2026
+  Date: December 14 2026
 -->
 <html lang="en">
   <head>
@@ -10,10 +10,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Limelight&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
   </head>
 
   <body>
     <div class="container">
+    <div id="wrapper">
     <header>
       <h1>The Life of Teresa Byrnes</h1>
       <h2>1919-2020</h2>
@@ -26,11 +33,12 @@
         <li><a href="hobbies.html">Hobbies</a></li>
       </ul>
     </nav>
-
     <main>
-      <img class="hero" src="images/hero_image_placeholder.png" alt="hero image">
+      <div id="hero" class="tab-desk">
+        <img src="images/hero.jpg" alt="hero">
+      </div>
       <div class="mobile">
-
+        <div class="mobilegrid">
         <h1>Who Was Teresa Byrnes?</h1>
         <p>She was my paternal great aunt, one of seven siblings, and an amazing person who deeply impacted
           the lives of everyone in my father's immediate family.
@@ -58,8 +66,8 @@
           and her story.
         </p>
 
-        <img src="images/homepage_article_placeholder.png" alt="placeholder, replace with photo">
-
+        <img src="images/sitting_on_stairs.jpg" alt="a black and white photo of a young woman">
+        </div>
       </div>
       <div class="tab-desk">
 
@@ -82,11 +90,10 @@
               died in the height of the COVID pandemic. My hope is that this website may serve as a tribute to her, and 
               a memorial to a life worth remembering.
             </p>
+          </div>
 
-        </div>
-          <h2>What Makes Her So Noteworthy?</h2>
-          <div class="grid">
-            <img src="images/homepage_article_placeholder.png" alt="placeholder, replace with photo">
+          <div class="row">
+            <img src="images/sitting_on_stairs.jpg" alt="a black and white photo of a young woman.">
             <p>
               My earlier statement that she deeply impacted the lives of those around her is an understatement.
               She had no children of her own and never married, but she helped raise her siblings after their mother's death,
@@ -99,17 +106,20 @@
               who, growing up, I always knew as "Aunt Tessie", was, but my hope is that after you leave, you will still remember her name,
               and her story.
             </p>
-          </div>
+        </div>
         </div>
         <!--December 5th note: I finally got the columns on the desktop display figured out, but now
         it won't switch to mobile when I change the screen size with Chrome's dev tools. That, and I can't
         figure out how to get rid of the massive amount of garbage area to the right of the screen.-->
+        <!--December 12th note: I solved the issues mentioned in my note from the 5th. However, I am now having trouble
+        with the hero image and grid on the tablet display.-->
     </main>
 
     <footer>
       <h3>&copy; Copyright Meghan Migliore 2026</h3>
-      <h3>All photos used are property of my family.</h3>
+      <h3>All photos used are property of my family unless stated otherwise. Stock Images are from [place link here]</h3>
     </footer>
+    </div>
     </div>
   </body>
 </html>
