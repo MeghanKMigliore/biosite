@@ -1,6 +1,6 @@
 /* 
 Author: Meghan Migliore
-Date: November 29, 2026
+Date: December 15, 2026
 File Name: Styles.css
 */
 
@@ -344,6 +344,7 @@ footer {
   }
   #aboutgrid p{
     max-width: 700px;
+    min-width: 400px;
     text-align: justify;
     font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   }
