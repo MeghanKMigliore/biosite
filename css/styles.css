@@ -1,6 +1,6 @@
 /* 
 Author: Meghan Migliore
-Date: December 15, 2026
+Date: December 17, 2026
 File Name: Styles.css
 */
 
@@ -275,7 +275,7 @@ footer {
   }
   blockquote {
     text-align: center;
-    box-shadow: rgba(000,000,000,0.5);
+    border: 5px solid rgb(37, 41, 31);
     background-color: burlywood;
     font-family: "Old Standard TT", Georgia, 'Times New Roman', Times, serif;
     padding: 10px;
@@ -453,7 +453,7 @@ footer {
   blockquote {
     float: left;
     text-align: center;
-    box-shadow: rgba(000,000,000,0.5);
+    border: 5px solid rgb(37, 41, 31);
     background-color: burlywood;
     font-family: "Old Standard TT", Georgia, 'Times New Roman', Times, serif;
   }
@@ -640,7 +640,7 @@ footer {
   blockquote {
     float: left;
     text-align: center;
-    box-shadow: rgba(000,000,000,0.5);
+    border: 5px solid rgb(37, 41, 31);
     background-color: burlywood;
     margin: 0 auto;
   }
